@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & local DBs
+.env
+*.db
+*.sqlite3
+
+# OS / Editor
+.DS_Store
+.vscode/
+*.swp
+setup_roadmap.py
